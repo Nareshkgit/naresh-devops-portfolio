@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kurapati Naresh — Senior DevOps Engineer specializing in AWS, Kubernetes, CI/CD automation, Terraform and GitOps.">
+  <meta name="theme-color" content="#080d18">
+  <title>Kurapati Naresh | Senior DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d18;--panel:#101827;--panel2:#131f31;--line:#26354b;--text:#edf3ff;--muted:#a0aec2;--blue:#70a7ff;--cyan:#6de0d2;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#142746 0%,transparent 35%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:10;background:#080d18eF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.1rem}.brand span{color:var(--blue)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:.88rem}.navlinks a:hover{color:var(--text)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:9px}
+    .hero{padding:105px 0 80px;display:grid;grid-template-columns:1.4fr .8fr;gap:55px;align-items:center}.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:20px}.dot{width:8px;height:8px;border-radius:50%;background:#68dfb1;box-shadow:0 0 16px #68dfb1}.hero h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.065em;margin:0 0 14px}.hero h1 span{color:var(--blue)}.role{font-size:clamp(1.05rem,2vw,1.4rem);font-weight:700;color:#c7d7f2;margin:0 0 18px}.intro{max-width:660px;color:var(--muted);font-size:1.03rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;font-weight:700;font-size:.9rem;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--blue);border-color:var(--blue);color:#08111f}.btn:hover{transform:translateY(-2px)}.btn.secondary:hover{border-color:var(--blue)}
+    .terminal{background:linear-gradient(145deg,#111e31,#0c1422);border:1px solid #2a3d58;border-radius:16px;box-shadow:0 25px 80px #0006;overflow:hidden;transform:rotate(1deg)}.termbar{padding:13px 16px;border-bottom:1px solid var(--line);display:flex;gap:7px}.termbar i{width:9px;height:9px;border-radius:50%;background:#52647d}.termcontent{padding:22px;font: .82rem/2 "DM Mono",monospace;color:#b6c5dc}.termcontent .green{color:var(--cyan)}.termcontent .blue{color:var(--blue)}.termcontent .indent{padding-left:18px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 70px}.stat{padding:20px;border:1px solid var(--line);border-radius:13px;background:#101827a8}.stat strong{display:block;font-size:1.8rem;letter-spacing:-.05em;color:var(--blue)}.stat span{font-size:.82rem;color:var(--muted)}
+    section{padding:74px 0;border-top:1px solid #ffffff0d}.section-head{margin-bottom:32px}.section-head h2{font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-.05em;margin:7px 0}.section-head p{color:var(--muted);max-width:700px;margin:0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}.card{background:linear-gradient(145deg,#111d2e,#0e1726);border:1px solid var(--line);border-radius:15px;padding:25px}.card p{color:var(--muted);margin:0}.focus-list{display:grid;gap:13px}.focus{display:flex;gap:12px;align-items:flex-start;color:#c7d4e8}.check{color:var(--cyan);font-family:"DM Mono",monospace}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill-card h3{margin:0 0 14px;font-size:1rem}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:.78rem;color:#c9d7ec;border:1px solid #30425b;background:#162338;padding:6px 10px;border-radius:7px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{position:relative;overflow:hidden}.project:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#467fc51a;right:-70px;top:-85px}.project .num{font: .8rem "DM Mono",monospace;color:var(--cyan)}.project h3{font-size:1.15rem;margin:9px 0}.project p{color:var(--muted);font-size:.92rem}.project ul{padding-left:18px;color:#c5d2e5;font-size:.87rem}.project li{margin:5px 0}.project .tags{margin-top:17px}
+    .timeline{border-left:1px solid #38506d;margin-left:8px;padding-left:26px;display:grid;gap:24px}.job{position:relative}.job:before{content:"";position:absolute;left:-32px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px #70a7ff20}.job h3{margin:0;font-size:1.12rem}.job .meta{color:var(--cyan);font: .78rem "DM Mono",monospace;margin:4px 0 12px}.job p,.job li{color:var(--muted);font-size:.91rem}.job ul{padding-left:19px}
+    .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.contact h2{font-size:2rem;letter-spacing:-.05em;margin:7px 0}.contact p{color:var(--muted);max-width:650px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:26px 0;color:#8190a7;font-size:.8rem;border-top:1px solid #ffffff0d}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:75px}.terminal{max-width:520px}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:20px 22px;background:#0b1321;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}.navlinks.open{display:flex}.menu{display:block}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.hero{padding:65px 0 55px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:1.4rem}.stat span{font-size:.72rem}.skills,.projects,.edu-grid{grid-template-columns:1fr}section{padding:58px 0}.termcontent{font-size:.72rem;padding:16px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">Naresh<span>.dev</span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+  </div>
+</header>
+<main>
+  <div class="wrap" id="home">
+    <section class="hero" style="border:0">
+      <div>
+        <div class="eyebrow"><span class="dot"></span><span class="mono">Open to international opportunities</span></div>
+        <h1>Hi, I'm <span>Naresh.</span></h1>
+        <p class="role">Senior DevOps Engineer</p>
+        <p class="intro">I build and support reliable cloud infrastructure, automated delivery pipelines and Kubernetes-based application platforms. My work spans AWS, Terraform, Docker, Kubernetes, CI/CD and GitOps.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work ↗</a>
+          <a class="btn secondary" href="mailto:kurapatinrsh@gmail.com">Contact me</a>
+        </div>
+      </div>
+      <div class="terminal" aria-label="Terminal-style technology summary">
+        <div class="termbar"><i></i><i></i><i></i></div>
+        <div class="termcontent">
+          <div><span class="green">$</span> whoami</div>
+          <div class="blue">kurapati-naresh</div>
+          <div><span class="green">$</span> focus --areas</div>
+          <div class="indent">cloud-infrastructure</div>
+          <div class="indent">ci-cd-automation</div>
+          <div class="indent">kubernetes-and-gitops</div>
+          <div><span class="green">$</span> tools --primary</div>
+          <div class="blue">AWS · Terraform · Docker</div>
+          <div class="blue">Kubernetes · Helm · Argo CD</div>
+          <div><span class="green">$</span> status</div>
+          <div class="blue">ready for the next challenge_</div>
+        </div>
+      </div>
+    </section>
+    <div class="stats">
+      <div class="stat"><strong>5+</strong><span>Years of experience</span></div>
+      <div class="stat"><strong>3–5</strong><span>Applications migrated</span></div>
+      <div class="stat"><strong>3</strong><span>Delivery environments: Dev, QA, UAT</span></div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><span class="mono">01 / About</span><h2>Engineering dependable delivery.</h2><p>A practical DevOps background across enterprise client engagements, application migration and cloud-native delivery.</p></div>
+    <div class="about-grid">
+      <div class="card"><p>I'm Kurapati Naresh, a Senior DevOps Engineer with 5+ years of experience at Accenture. I work across cloud infrastructure, CI/CD automation, containerization, Kubernetes orchestration, GitOps deployments and production support. In my current engagement, I support application migration and ongoing DevOps activities, including Docker image upgrades, Helm chart changes, Argo CD application management and release validation.</p></div>
+      <div class="card focus-list">
+        <div class="focus"><span class="check">01</span><span>Automating application build, image and deployment workflows.</span></div>
+        <div class="focus"><span class="check">02</span><span>Managing containerized workloads on Kubernetes and Amazon EKS.</span></div>
+        <div class="focus"><span class="check">03</span><span>Supporting GitOps delivery with Helm and Argo CD.</span></div>
+        <div class="focus"><span class="check">04</span><span>Troubleshooting deployments, configuration and connectivity issues.</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><span class="mono">02 / Technical skills</span><h2>Tools I work with.</h2><p>Technologies and platforms from my professional experience.</p></div>
+    <div class="skills">
+      <div class="card skill-card"><h3>Cloud</h3><div class="tags"><span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">IAM</span><span class="tag">VPC</span><span class="tag">S3</span><span class="tag">ELB</span><span class="tag">ECS</span><span class="tag">RDS</span><span class="tag">Lambda</span><span class="tag">CloudWatch</span></div></div>
+      <div class="card skill-card"><h3>Containers & orchestration</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Amazon EKS</span><span class="tag">Helm</span></div></div>
+      <div class="card skill-card"><h3>CI/CD & GitOps</h3><div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">GoCD</span><span class="tag">Argo CD</span><span class="tag">Git</span></div></div>
+      <div class="card skill-card"><h3>Infrastructure automation</h3><div class="tags"><span class="tag">Terraform</span><span class="tag">Ansible</span></div></div>
+      <div class="card skill-card"><h3>Monitoring & repositories</h3><div class="tags"><span class="tag">ELK Stack</span><span class="tag">Elasticsearch</span><span class="tag">Kibana</span><span class="tag">Nexus</span><span class="tag">Harbor</span></div></div>
+      <div class="card skill-card"><h3>Systems & API tools</h3><div class="tags"><span class="tag">Linux</span><span class="tag">Ubuntu</span><span class="tag">RHEL</span><span class="tag">Shell</span><span class="tag">Python (Basic)</span><span class="tag">Apigee</span><span class="tag">Kong</span><span class="tag">Postman</span><span class="tag">ServiceNow</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><span class="mono">03 / Selected work</span><h2>Experience highlights.</h2><p>Examples based on responsibilities from my professional experience. Client-specific information and confidential implementation details are intentionally excluded.</p></div>
+    <div class="projects">
+      <article class="card project"><span class="num">CASE STUDY / 01</span><h3>Three-tier application migration</h3><p>Contributed to lift-and-shift migration activities for 3–5 complex applications from vendor-managed environments.</p><ul><li>Supported infrastructure preparation and application configuration.</li><li>Worked on containerization, deployment setup and environment integration.</li><li>Coordinated with vendor and internal teams on connectivity and dependencies.</li></ul><div class="tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Kubernetes</span></div></article>
+      <article class="card project"><span class="num">CASE STUDY / 02</span><h3>CI/CD workflow automation</h3><p>Moved application delivery activities from manual execution toward automated GitHub Actions workflows.</p><ul><li>Automated application builds and Docker image creation.</li><li>Supported artifact publishing and deployment activities.</li><li>Performed release validation and troubleshooting.</li></ul><div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Docker</span><span class="tag">Nexus</span><span class="tag">Harbor</span></div></article>
+      <article class="card project"><span class="num">CASE STUDY / 03</span><h3>Kubernetes & Helm application delivery</h3><p>Supported application deployments and upgrades on Kubernetes and Amazon EKS.</p><ul><li>Modified Helm charts and environment-specific values.</li><li>Managed Deployments, Services, ConfigMaps and Secrets.</li><li>Supported rolling updates and deployment issue resolution.</li></ul><div class="tags"><span class="tag">Kubernetes</span><span class="tag">Amazon EKS</span><span class="tag">Helm</span></div></article>
+      <article class="card project"><span class="num">CASE STUDY / 04</span><h3>GitOps operations with Argo CD</h3><p>Managed assigned Argo CD applications and supported GitOps-based delivery.</p><ul><li>Integrated Git repositories with Argo CD applications.</li><li>Worked with application configuration and synchronization policies.</li><li>Monitored deployment health and investigated sync issues.</li></ul><div class="tags"><span class="tag">Argo CD</span><span class="tag">Git</span><span class="tag">Helm</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><span class="mono">04 / Experience</span><h2>Professional journey.</h2><p>Enterprise DevOps experience at Accenture across client engagements.</p></div>
+    <div class="timeline">
+      <div class="job"><h3>Senior DevOps Engineer · MOD-GARAGE engagement</h3><div class="meta">ACCENTURE · OCT 2024 — PRESENT</div><p>Application migration, CI/CD automation and ongoing DevOps ownership across Development, QA and UAT.</p><ul><li>Contributed to migration of 3–5 three-tier applications.</li><li>Automated build, image and deployment activities with GitHub Actions.</li><li>Managed Docker images, Helm charts, Kubernetes/EKS deployments and Argo CD applications.</li><li>Supported application upgrades, release validation and troubleshooting.</li></ul></div>
+      <div class="job"><h3>DevOps Engineer · Merck engagement</h3><div class="meta">ACCENTURE · JUL 2021 — OCT 2024</div><p>CI/CD pipeline development, infrastructure automation, API gateway support and production monitoring.</p><ul><li>Maintained Jenkins and GitHub-based CI/CD pipelines.</li><li>Used Terraform and Ansible for infrastructure provisioning and configuration management.</li><li>Worked with AWS services, Apigee, Kong, ELK Stack and ServiceNow.</li><li>Supported application deployments and production troubleshooting across multiple environments.</li></ul></div>
+    </div>
+  </div></section>
+
+  <section id="recognition"><div class="wrap">
+    <div class="section-head"><span class="mono">05 / Recognition & education</span><h2>Learning and contribution.</h2></div>
+    <div class="edu-grid">
+      <div class="card"><h3>Recognition</h3><p><strong>Accenture ACE Award</strong><br>Recognition for contributions at Accenture.</p><p style="margin-top:15px"><strong>Certificate of Excellence</strong><br>Recognition for client delivery on the VodafoneThree engagement (November 2026).</p></div>
+      <div class="card"><h3>Education</h3><p><strong>Bachelor of Technology (B.Tech)</strong><br>Electrical & Electronics Engineering<br>Jayamukhi Institute of Technological Sciences (JITS) · 2014</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact">
+      <div><span class="mono">06 / Contact</span><h2>Let's connect.</h2><p>I'm open to Senior DevOps Engineer and related cloud-native opportunities internationally. Feel free to reach out about roles, collaboration or technical discussions.</p><div class="contact-links"><a class="btn primary" href="mailto:kurapatinrsh@gmail.com">Email Naresh ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/kurapatinaresh/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+      <div class="card"><div class="mono">CONTACT DETAILS</div><p style="margin-top:12px"><strong>Kurapati Naresh</strong><br><a href="mailto:kurapatinrsh@gmail.com">kurapatinrsh@gmail.com</a><br>+91-7013604532<br>Hyderabad, India<br>Open to international relocation</p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Kurapati Naresh. Built for the next deployment.</span><span>Designed for clarity · Built with HTML, CSS & JavaScript</span></div></footer>
+<script>
+  const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+  menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
