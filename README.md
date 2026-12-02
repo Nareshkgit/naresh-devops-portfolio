@@ -29,6 +29,6 @@ Edit `index.html`, commit the changes and push them to the `main` branch. GitHub
 ## Contact details currently included
 
 - Email: kurapatinrsh@gmail.com
-- Phone: +91-7013604532
+- Phone: +91-70136XXXXXX
 - LinkedIn: https://www.linkedin.com/in/kurapatinaresh/
 - Location: Hyderabad, India
